@@ -12,7 +12,7 @@
 
 **I enjoy building practical applications and exploring modern web technologies.**
 
-[GitHub](https://github.com/BiporshiChakma) · [Repositories](https://github.com/BiporshiChakma?tab=repositories)
+[GitHub](https://github.com/BiporshiChakma) · [Repositories](https://github.com/BiporshiChakma?tab=repositories)  · [My-Portfolio](https://my-portfolio-kohl-chi-58.vercel.app/#home)
 
 </div>
 

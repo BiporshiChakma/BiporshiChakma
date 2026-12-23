@@ -1,6 +1,10 @@
 
 <div align="center">
 
+  <div align="center">
+  <img src="banner.png" width="100%" alt="Biporshi Chakma GitHub Banner"/>
+</div
+
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Biporshi+Chakma+%F0%9F%91%8B;Backend+Developer+%7C+Web+Developer;Building+clean+%26+useful+web+experiences" alt="Typing SVG" />
 </a>

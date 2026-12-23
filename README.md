@@ -2,7 +2,7 @@
 <div align="center">
 
   <div align="center">
-  <img src="banner.png" width="100%" alt="Biporshi Chakma GitHub Banner"/>
+  <img src="banner1.png" width="100%" alt="Biporshi Chakma GitHub Banner"/>
 </div
 
 <a href="https://git.io/typing-svg">

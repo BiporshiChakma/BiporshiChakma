@@ -16,9 +16,11 @@
 
 **I enjoy building practical applications and exploring modern web technologies.**
 
-[GitHub](https://github.com/BiporshiChakma) · [Repositories](https://github.com/BiporshiChakma?tab=repositories)  · [My-Portfolio](https://my-portfolio-kohl-chi-58.vercel.app/#home) · [linkedin](https://www.linkedin.com/in/biporshi-chakma/)
-
-
+[GitHub](https://github.com/BiporshiChakma) ·
+[Repositories](https://github.com/BiporshiChakma?tab=repositories) ·
+[Portfolio](https://my-portfolio-kohl-chi-58.vercel.app/#home) ·
+[LinkedIn](https://www.linkedin.com/in/biporshi-chakma/) ·
+[Email](mailto:biporshichakma277@gmail.com)
 
 
 </div>

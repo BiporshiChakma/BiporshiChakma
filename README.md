@@ -14,8 +14,11 @@
   <img src="https://img.shields.io/github/followers/BiporshiChakma?style=for-the-badge&logo=github&color=181717" alt="Followers" />
 </p>
 
-**I enjoy building practical applications and exploring modern web technologies.**
+**I enjoy building practical applications and exploring modern web technologies.** 
+
 biporshichakma277@gmail.com
+
+
 [GitHub](https://github.com/BiporshiChakma) ·
 [Repositories](https://github.com/BiporshiChakma?tab=repositories) ·
 [Portfolio](https://my-portfolio-kohl-chi-58.vercel.app/#home) ·

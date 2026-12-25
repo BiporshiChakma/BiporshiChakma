@@ -60,7 +60,7 @@
 <h3 align="center">🚗 VehicleRentalSystem</h3>
 
 <p align="center">
-A vehicle rental application project.
+  A full-stack vehicle rental application designed to make browsing, booking, and managing rental vehicles simple and convenient.
 </p>
 
 <p align="center">
@@ -75,7 +75,7 @@ A vehicle rental application project.
 <h3 align="center">📚 Boibazar</h3>
 
 <p align="center">
-A book-focused web application project.
+  A book-focused web application designed to make discovering, browsing, and purchasing books simple and convenient.
 </p>
 
 <p align="center">

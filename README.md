@@ -18,6 +18,8 @@
 
 [GitHub](https://github.com/BiporshiChakma) · [Repositories](https://github.com/BiporshiChakma?tab=repositories)  · [My-Portfolio](https://my-portfolio-kohl-chi-58.vercel.app/#home) · [linkedin](https://www.linkedin.com/in/biporshi-chakma/)
 
+(biporshichakma277@gmail.com)
+
 
 </div>
 
